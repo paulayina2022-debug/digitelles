@@ -130,7 +130,7 @@ export default function App() {
   };
 
   return (
-    <div className="min-h-screen bg-[#FAF7F2] text-[#2D2226] flex flex-col selection:bg-[#F2D6DC] selection:text-[#5B132B]">
+    <div className="min-h-screen bg-[#FDF8F5] text-[#4A2C2C] flex flex-col selection:bg-[#F3E4E2] selection:text-[#6D213C]">
       
       {/* Global Header */}
       <Header
