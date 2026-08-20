@@ -1,0 +1,6 @@
+{
+  "name": "Digitelles — Cours Particuliers 100% Féminins",
+  "description": "Plateforme de mise en relation d'enseignantes qualifiées et d'élèves (femmes et filles) pour des cours particuliers à domicile bienveillants et sécurisés.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

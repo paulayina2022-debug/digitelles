@@ -1,0 +1,70 @@
+@import "tailwindcss";
+
+@theme {
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  
+  --color-brand-primary: #6D213C;
+  --color-brand-dark: #4A2C2C;
+  --color-brand-accent: #B35D4C;
+  --color-brand-border: #E8D3D1;
+  --color-brand-bg: #FDF8F5;
+  --color-brand-surface: #FAF2EE;
+  --color-brand-green: #2D5A27;
+  --color-brand-gold: #D4AF37;
+  
+  --color-bordeaux-900: #38101E;
+  --color-bordeaux-800: #4A2C2C;
+  --color-bordeaux-700: #571930;
+  --color-bordeaux-600: #6D213C;
+  --color-bordeaux-500: #882B4B;
+  
+  --color-terracotta-800: #8C3D2E;
+  --color-terracotta-700: #9E4E3E;
+  --color-terracotta-600: #B35D4C;
+  --color-terracotta-500: #C57363;
+  --color-terracotta-400: #D98E80;
+  
+  --color-powder-100: #FDF8F5;
+  --color-powder-200: #FAF2EE;
+  --color-powder-300: #F3E4E2;
+  --color-powder-400: #E8D3D1;
+  
+  --color-cream-50: #FFFFFF;
+  --color-cream-100: #FDF8F5;
+  --color-cream-200: #FAF2EE;
+  --color-cream-300: #E8D3D1;
+
+  --color-gold-600: #B8860B;
+  --color-gold-500: #C58B3A;
+  --color-gold-400: #D4AF37;
+  --color-gold-100: #FAF3E0;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    background-color: #FDF8F5;
+    color: #4A2C2C;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-serif);
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #FAF2EE;
+}
+::-webkit-scrollbar-thumb {
+  background: #E8D3D1;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #B35D4C;
+}
+
